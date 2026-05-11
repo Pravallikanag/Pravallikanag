@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Pravallika 👋
 
-<!--
-**Pravallikanag/Pravallikanag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ECE student | Python & Machine Learning Learner | Building projects daily**
 
-Here are some ideas to get you started:
+I’m currently working through a structured 6‑month roadmap focused on:
+- Python (OOP, Pandas, NumPy)
+- Machine Learning fundamentals
+- Deep learning (PyTorch)
+- Deployment (FastAPI, Streamlit, Docker)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔥 What I'm working on right now
+- Daily Python practice  
+- Small automation scripts  
+- Mini ML projects to build my portfolio  
+
+### 🛠 Skills I'm growing
+- Python, Pandas, NumPy  
+- Scikit‑learn, PyTorch  
+- Git & GitHub  
+- Jupyter Notebooks  
+
+### 🎯 Goals for 2026
+- Build 4+ portfolio ML projects  
+- Complete my 6‑month ML roadmap  
+- Land an ML/Data internship  
+
+### 🌐 Connect with me
+LinkedIn: <your-link>  
+Email: <your-email>
+
