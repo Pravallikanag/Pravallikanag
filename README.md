@@ -25,6 +25,7 @@ I’m currently working through a structured 6‑month roadmap focused on:
 - Land an ML/Data internship  
 
 ###  Connect with me
-LinkedIn: <your-link>  
+LinkedIn: [linkedin.com](https://www.linkedin.com/in/pravallikanag)
 Email: <your-email>
+
 
