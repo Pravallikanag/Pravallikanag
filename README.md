@@ -1,4 +1,4 @@
-# Hi, I'm Pravallika 👋
+# Hi, I'm Pravallika 
 
 **ECE student | Python & Machine Learning Learner | Building projects daily**
 
@@ -8,23 +8,23 @@ I’m currently working through a structured 6‑month roadmap focused on:
 - Deep learning (PyTorch)
 - Deployment (FastAPI, Streamlit, Docker)
 
-### 🔥 What I'm working on right now
+###  What I'm working on right now
 - Daily Python practice  
 - Small automation scripts  
 - Mini ML projects to build my portfolio  
 
-### 🛠 Skills I'm growing
+###  Skills I'm growing
 - Python, Pandas, NumPy  
 - Scikit‑learn, PyTorch  
 - Git & GitHub  
 - Jupyter Notebooks  
 
-### 🎯 Goals for 2026
+###  Goals for 2026
 - Build 4+ portfolio ML projects  
 - Complete my 6‑month ML roadmap  
 - Land an ML/Data internship  
 
-### 🌐 Connect with me
+###  Connect with me
 LinkedIn: <your-link>  
 Email: <your-email>
 
